@@ -1,0 +1,108 @@
+.success-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#eef4ff,#ffffff);
+    padding:40px;
+}
+
+.success-card{
+    width:550px;
+    background:#fff;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+    animation:popup .5s ease;
+}
+
+@keyframes popup{
+    from{
+        transform:scale(.8);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+.success-icon{
+    width:90px;
+    height:90px;
+    margin:auto;
+    border-radius:50%;
+    background:#22c55e;
+    color:#fff;
+    font-size:45px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.success-card h1{
+    color:#222;
+    margin-bottom:10px;
+}
+
+.message{
+    color:#666;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+.order-details{
+    background:#f8f9fc;
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:30px;
+}
+
+.detail{
+    display:flex;
+    justify-content:space-between;
+    margin:15px 0;
+    font-size:17px;
+}
+
+.status{
+    color:#22c55e;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+}
+
+.shop-btn,
+.order-btn{
+    flex:1;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.shop-btn{
+    background:#2563eb;
+    color:#fff;
+}
+
+.shop-btn:hover{
+    background:#1d4ed8;
+}
+
+.order-btn{
+    background:#fff;
+    color:#2563eb;
+    border:2px solid #2563eb;
+}
+
+.order-btn:hover{
+    background:#2563eb;
+    color:#fff;
+}
